@@ -302,6 +302,7 @@ faster.
 - [dyte](https://dyte.io) - An all-in-one Video SDK to help you build powerful live experiences in your product.
 - [prismic](https://prismic.io/) - Headless Page Builder - Launch and Iterate Faster
 - [True Devtools](https://truedevtools.com) - All-in-one Toolkit for Developers
+- [Ceshousu Dev & Contrast Lab](https://ceshousu.com/en/collections/developer-typing-and-coding-drills/) - Free client-side code typing speed benchmark, mechanical switch chatter checker, and WCAG 2.2 contrast tool.
 
 ## Utilities
 [Trigger.dev](https://trigger.dev/) - The open source Background Jobs framework for TypeScript
