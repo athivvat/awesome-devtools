@@ -63,6 +63,7 @@ A curated list of awesome developer tools. Inspired by the [awesome](https://git
 - [Humaan.ai](https://humaan.ai/) - The easiest way to applied intelligence
 - [Galileo](https://www.rungalileo.io/) - Instantly debug, curate, optimize, fix, track your machine learning data
 - [Slai](https://www.getbeam.dev/) - Serverless runtimes for ambitious projects
+- [Agent Barn](https://agentbarn.dev) - Open-source (Apache-2.0) control plane for AI agents, self-hosted on your own Kubernetes with Helm
 
 ### Generative AI
 
