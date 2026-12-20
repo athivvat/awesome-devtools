@@ -85,6 +85,7 @@ faster.
 #### Audio
 - [Replica Studio](https://replicastudios.com/) - AI voice actors for games, film & the metaverse
 - [AssemblyAI](https://www.assemblyai.com/) - Transcribe and understand audio with a single AI-powered API
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 #### Video
 - [Zubtitle](https://zubtitle.com/) - Create awesome videos for social media in minutes
