@@ -115,6 +115,7 @@ faster.
 - [LangChain](https://www.langchain.com/) - Get your LLM application from prototype to production
 
 ## Authentication
+- [Number Nine](https://number9.online/?lang=en) - Private virtual phone numbers (SMS & Voice OTP transcription), disposable temp email, REST API v2, and MCP server for E2E auth testing and AI agents.
 - [SuperTokens](https://supertokens.com/) - Open source user authentication
 - [Ory.sh](https://www.ory.sh/) - The infrastructure for secure internet applications
 - [Permit.io](https://www.permit.io/) - Never build permissions again
