@@ -146,6 +146,7 @@ faster.
 ## Business Operation
 ### Document management and Signature
 - [Documenso](https://documenso.com/) - The open source DocuSign Alternative
+- [GladDoc](https://gladdoc.com/): Free PDF and everyday tools to edit, merge, compress, convert and sign in your browser, no sign up, files stay on your device.
 
 ### Time Scheduling
 - [Cal.com](https://cal.com/) - Scheduling infrastructure for everyone.
