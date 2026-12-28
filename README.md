@@ -298,6 +298,9 @@ faster.
 - [Flows](https://flows.sh/) - User onboarding for modern SaaS
 
 ## Web Development and Tools
+
+- [BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI compatibility checks, Vite integration, and CI release validation (MIT).
+
 - [puck](https://github.com/measuredco/puck) - The self-hosted drag and drop editor for React.
 - [dyte](https://dyte.io) - An all-in-one Video SDK to help you build powerful live experiences in your product.
 - [prismic](https://prismic.io/) - Headless Page Builder - Launch and Iterate Faster
