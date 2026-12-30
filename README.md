@@ -293,6 +293,7 @@ faster.
 - [Pagerly](https://pagerly.io) -  Simplify Oncall and Incidence Management over Slack. Reduce MTTR using Incidence Response
 - [highlight.io](https://www.highlight.io/) - The open source, fullstack Monitoring Platform.
 - [openstatus](https://www.openstatus.dev/) - an open source alternative to your current monitoring service with a beautiful status page.
+- [Mothlight](https://github.com/k1yr5/mothlight) - Single-file, zero-dependency Node.js server inspection UI for live logs, listening ports, processes, resource usage, and read-only SQLite browsing.
 
 ## Tools for SaaS
 - [Flows](https://flows.sh/) - User onboarding for modern SaaS
