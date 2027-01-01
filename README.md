@@ -286,6 +286,7 @@ faster.
 - [Plane](https://plane.so/) - Project management tool from the future.
 - [Feedbackjar](https://github.com/fayazara/feedbackjar) - An open source feedback management, public roadmap, and changelog platform.
 - [Organise](https://orgnise.in/) -  Bringing your team's knowledge and projects together in one place, simply and fast.
+- [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs synced two-way with GitHub, Linear, and Jira.
 
 ## System Monitor
 - [BetterStack](https://betterstack.com/) - Delightful observability tools that turn your logs & monitoring into a secret weapon for shipping better software faster.
